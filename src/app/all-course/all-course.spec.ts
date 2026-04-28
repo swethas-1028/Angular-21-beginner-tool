@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { MenuList } from './menu-list';
+import { AllCourse } from './all-course';
 
-describe('MenuList', () => {
-  let component: MenuList;
-  let fixture: ComponentFixture<MenuList>;
+describe('AllCourse', () => {
+  let component: AllCourse;
+  let fixture: ComponentFixture<AllCourse>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [MenuList],
+      imports: [AllCourse],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(MenuList);
+    fixture = TestBed.createComponent(AllCourse);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
